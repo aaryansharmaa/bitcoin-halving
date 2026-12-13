@@ -11,8 +11,12 @@ function App() {
   const { width, height } = useWindowSize();
 
   useEffect(() => {
-    // Set the target date and time for the countdown
-    const targetDate = new Date("April 27, 2024 07:58:32 UTC").getTime();
+    // Set the target date and time for the countdown.
+    // The fourth halving (block 840,000, 3.125 BTC) was mined on 2024-04-20, so the
+    // next halving is the fifth: block 1,050,000 at 1.5625 BTC. Only the block height
+    // is exact; the calendar date is an estimate from recent average block time and
+    // can drift. Reference: https://bitcoin.org/en/halving
+    const targetDate = new Date("April 12, 2028 12:00:00 UTC").getTime();
 
     // Update the countdown every second
     const interval = setInterval(() => {
